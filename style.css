@@ -1,0 +1,106 @@
+
+body {
+    background-color: beige;
+    color: #333;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+}
+
+#site-header {
+    background-color: rgb(47, 79, 79);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+h2 {
+    text-align: right;
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+    margin: 25px 5%;
+}
+
+main {
+    width: 90%;
+    margin: auto;
+}
+
+.book-card {
+    display: inline-block;
+    width: 30%;
+    box-sizing: border-box;
+    padding: 15px;
+    margin: 10px;
+    border: 3px dashed #8b7355;
+    border-radius: 12px;
+    background-color: #fffdf7;
+    vertical-align: top;
+}
+
+.book-card h3 {
+    color: darkslategray;
+}
+
+.book-card h3 i {
+    margin-right: 6px;
+}
+
+.book-card b {
+    color: hsl(18, 70%, 40%);
+    font-size: 1.1em;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+li i {
+    color: darkslategray;
+    margin-right: 8px;
+}
+
+button {
+    padding: 0.7em 1.3em;
+    margin: 10px;
+    border: 2px solid darkslategray;
+    border-radius: 8px;
+    background-color: darkslategray;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: gold;
+    color: black;
+}
+
+footer {
+    background-color: rgb(47, 79, 79);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+@media (max-width: 700px) {
+    .book-card {
+        display: block;
+        width: 90%;
+        margin: 15px auto;
+    }
+}
